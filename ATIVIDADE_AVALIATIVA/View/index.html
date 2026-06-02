@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Calçados infantis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Cadastrar Calçados</h2>
+    <form id="formProduto">
+        <label>Nome do Calçado</label>
+        <input type="text" id="nomeCalçado" required><br><br>
+
+        <label>Preço R$:</label>
+        <input type="number" id="preçoCalçado" step="0.01" required><br><br>
+
+        <button type="sumit">Cadastrar</button>
+    </form>
+
+    <h3>Lista de Calçados:</h3>
+    <ul id="listaCalçados"></ul>
+    
+    <script src="script.js"></script>
+</body>
+</html>
